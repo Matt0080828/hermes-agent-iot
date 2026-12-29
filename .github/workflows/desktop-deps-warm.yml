@@ -83,7 +83,7 @@ jobs:
           }
           try { Set-MpPreference -DisableRealtimeMonitoring $true } catch { Write-Host 'Could not disable windows defender' }
 
-      - uses: useblacksmith/checkout@25227e61ff9dafe400e22fa487b673eac4e4409a  # v1
+      - uses: useblacksmith/checkout@75c49b6ed30ce59336e9252425796cfcfac155f8  # v1
         with:
           ref: ${{ github.sha }}
           fetch-depth: 1
